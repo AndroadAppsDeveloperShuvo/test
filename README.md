@@ -1,2 +1,1 @@
-# test
-amar-hisab-test
+# amarhisab.com
